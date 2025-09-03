@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberSaaS - Agende seu Corte Premium</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body>
+    Header fixo com glassmorphism e navegação moderna
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">BarberSaaS</h1>
+        <nav class="nav">
+          <a href="login.html" class="btn-login">
+            <span>Login</span>
+          </a>
+          <a href="cadastro.html" class="btn-cadastro">
+            <span>Cadastrar</span>
+          </a>
+          <a href="barbeiro-login.html" class="btn-barbeiro">
+            <span>Área do Barbeiro</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="container">
+          <h2>Transforme seu visual com os melhores barbeiros</h2>
+          <p>
+            Experiência premium de agendamento com tecnologia de ponta. Escolha
+            seu barbeiro, serviço e horário em uma interface sofisticada e
+            intuitiva.
+          </p>
+          <a href="agendamento.html" class="btn-primary">
+            <span>Agendar Agora</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M5 12H19M19 12L12 5M19 12L12 19"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="services">
+        <div class="container">
+          <h3>Nossos Serviços Premium</h3>
+          <div class="services-grid">
+            <div class="service-card">
+              <h4>Corte Clássico</h4>
+              <p>Cortes tradicionais e atemporais com técnicas refinadas</p>
+              <span class="price">R$ 35,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Corte Moderno</h4>
+              <p>Estilos contemporâneos e tendências atuais</p>
+              <span class="price">R$ 45,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Barba Completa</h4>
+              <p>Aparar, modelar e finalizar com produtos premium</p>
+              <span class="price">R$ 25,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Bigode Estilizado</h4>
+              <p>Modelagem e cuidados especiais para bigode</p>
+              <span class="price">R$ 15,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Tratamento Capilar</h4>
+              <p>Hidratação e cuidados especiais para o cabelo</p>
+              <span class="price">R$ 40,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Pacote Premium</h4>
+              <p>Corte + Barba + Tratamento + Finalização</p>
+              <span class="price">R$ 85,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Sobrancelha Masculina</h4>
+              <p>Design e modelagem profissional</p>
+              <span class="price">R$ 20,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Relaxamento</h4>
+              <p>Alisamento e tratamento para cabelos crespos</p>
+              <span class="price">R$ 60,00</span>
+            </div>
+            <div class="service-card">
+              <h4>Coloração</h4>
+              <p>Tintura e coloração profissional</p>
+              <span class="price">R$ 70,00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="barbers">
+        <div class="container">
+          <h3>Nossos Profissionais</h3>
+          <div class="barbers-grid" id="barbersGrid">
+            Barbeiros serão carregados via JavaScript
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; 2024 BarberSaaS. Experiência premium em agendamento de serviços
+          de barbearia.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

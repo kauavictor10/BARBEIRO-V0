@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - BarberSaaS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html" style="color: white; text-decoration: none;">BarberSaaS</a></h1>
+            <nav class="nav">
+                <span id="userInfo" class="user-info"></span>
+                <a href="#" id="logoutBtn" class="btn-login">Sair</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="form-container" style="max-width: 600px;">
+                <h2 style="text-align: center; margin-bottom: 2rem; color: #2c3e50;">Agendar Horário</h2>
+                
+                <div id="alertContainer"></div>
+                
+                <form id="agendamentoForm">
+                    <div class="form-group">
+                        <label for="barbeiro">Escolha o Barbeiro</label>
+                        <select id="barbeiro" name="barbeiro" required>
+                            <option value="">Selecione um barbeiro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="servico">Tipo de Serviço</label>
+                        <select id="servico" name="servico" required>
+                            <option value="">Selecione o serviço</option>
+                            <option value="corte" data-price="25">Corte Masculino - R$ 25,00</option>
+                            <option value="barba" data-price="15">Barba - R$ 15,00</option>
+                            <option value="corte-barba" data-price="35">Corte + Barba - R$ 35,00</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="data">Data</label>
+                        <input type="date" id="data" name="data" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="horario">Horário</label>
+                        <select id="horario" name="horario" required>
+                            <option value="">Selecione o horário</option>
+                            <option value="08:00">08:00</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="observacoes">Observações (opcional)</label>
+                        <input type="text" id="observacoes" name="observacoes" placeholder="Alguma observação especial?">
+                    </div>
+                    
+                    <div id="resumoAgendamento" style="background: #f8f9fa; padding: 1rem; border-radius: 5px; margin-bottom: 1rem; display: none;">
+                        <h4>Resumo do Agendamento:</h4>
+                        <p id="resumoTexto"></p>
+                        <p id="resumoPreco" style="font-weight: bold; color: #27ae60;"></p>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Confirmar Agendamento</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="agendamento.js"></script>
+</body>
+</html>
